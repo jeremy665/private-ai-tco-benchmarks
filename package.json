@@ -1,0 +1,45 @@
+{
+  "name": "private-ai-tco-calc",
+  "version": "1.0.0",
+  "description": "Deterministic 12-month and 36-month Private AI TCO, GPU VRAM sizing, and cloud VM vs on-prem vs enterprise ZDR API cost modeler (2026 US market benchmarks).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "private-ai-tco": "./bin/cli.mjs"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "data/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "keywords": [
+    "private-ai",
+    "private-ai-pricing",
+    "llm-tco",
+    "gpu-sizing",
+    "vram-calculator",
+    "self-hosted-llm",
+    "mlops-cost",
+    "ai-infrastructure"
+  ],
+  "homepage": "https://privateaipricing.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/private-ai-tco-benchmarks.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/private-ai-tco-benchmarks/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

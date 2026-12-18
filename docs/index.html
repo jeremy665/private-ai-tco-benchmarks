@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026 Private AI Infrastructure TCO Benchmarks &amp; Open Dataset</title>
+  <meta name="description" content="Open 2026 US market TCO dataset comparing dedicated private cloud GPU VMs, DIY on-premises GPU servers, and enterprise zero-retention APIs over 12 and 36 months." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root { --paper:#FAFAF8; --ink:#141518; --muted:#4B4E56; --claret:#7A1F2B; --moss:#1B5E3F; --rule:#DDDCD6; --stone:#F2F1EC; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:400 16.5px/1.65 system-ui,-apple-system,Segoe UI,sans-serif; }
+    .top { height:4px; background:#16181D; }
+    main { max-width:940px; margin:0 auto; padding:42px 22px 72px; }
+    .kicker { font:600 11.5px/1.3 ui-monospace,Menlo,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--claret); }
+    h1 { font:700 clamp(30px,4vw,44px)/1.1 Georgia,serif; margin:10px 0 14px; letter-spacing:-.02em; }
+    h2 { font:700 24px/1.2 Georgia,serif; margin:38px 0 12px; padding-top:16px; border-top:1px solid var(--rule); }
+    p { max-width:72ch; color:var(--muted); }
+    a { color:var(--claret); font-weight:600; }
+    table { width:100%; border-collapse:collapse; margin:20px 0; background:#fff; border:1px solid var(--rule); font-size:14.5px; }
+    th, td { padding:11px 12px; border-bottom:1px solid var(--rule); text-align:left; }
+    th { background:var(--stone); font:700 11.5px/1.3 ui-monospace,Menlo,monospace; text-transform:uppercase; }
+    td.num, th.num { text-align:right; font-family:ui-monospace,Menlo,monospace; white-space:nowrap; }
+    .box { background:#fff; border:1px solid var(--rule); border-left:4px solid var(--moss); padding:16px 18px; margin:22px 0; }
+    ul { padding-left:20px; display:grid; gap:8px; }
+    code { font-family:ui-monospace,Menlo,monospace; font-size:13.5px; background:var(--stone); padding:2px 6px; border-radius:3px; }
+  </style>
+</head>
+<body>
+  <div class="top"></div>
+  <main>
+    <span class="kicker">Open CC-BY-4.0 Dataset &amp; MIT Node Package</span>
+    <h1>2026 Private AI Infrastructure TCO Benchmarks</h1>
+    <p>
+      Open engineering dataset and deterministic calculator modeling 12-month and 36-month Total Cost of Ownership (TCO) across single-tenant private cloud GPU VMs, DIY on-premises GPU servers, and enterprise zero-retention APIs. Run interactive team scenarios and export PDF/DOCX board briefs directly on <a href="https://privateaipricing.com/">Private AI Pricing</a>.
+    </p>
+
+    <div class="box">
+      <strong>Interactive Web Modeler &amp; Open CLI:</strong> Use the browser-side <a href="https://privateaipricing.com/">Private AI Pricing Calculator</a> for instant 12-month and 36-month TCO modeling, or install the MIT library via <code>npm install private-ai-tco-calc</code>.
+    </div>
+
+    <h2>2026 Reserved Private Cloud GPU VM vs On-Premises CapEx Rates</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>GPU Configuration</th>
+          <th class="num">VRAM</th>
+          <th>Target Model Class</th>
+          <th class="num">Reserved Cloud / Mo</th>
+          <th class="num">On-Prem CapEx</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1x NVIDIA L4</td><td class="num">24 GB</td><td>8B-14B FP8 / INT4</td><td class="num">$650-$900</td><td class="num">$14,500</td></tr>
+        <tr><td>1x NVIDIA L40S</td><td class="num">48 GB</td><td>14B-32B FP8 RAG</td><td class="num">$1,100-$1,650</td><td class="num">$22,500</td></tr>
+        <tr><td>2x NVIDIA L40S</td><td class="num">96 GB</td><td>70B FP8 Reasoning</td><td class="num">$2,250-$3,100</td><td class="num">$48,000</td></tr>
+        <tr><td>1x NVIDIA H100 80GB</td><td class="num">80 GB</td><td>70B FP8 High-Throughput</td><td class="num">$2,450-$3,400</td><td class="num">$58,000</td></tr>
+        <tr><td>2x NVIDIA H100 NVLink</td><td class="num">160 GB</td><td>70B-120B MoE HA Pair</td><td class="num">$4,900-$6,900</td><td class="num">$148,000</td></tr>
+        <tr><td>4x-8x H100 / H200</td><td class="num">320+ GB</td><td>Frontier MoE Cluster</td><td class="num">$9,800-$21,000</td><td class="num">$315,000</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Core Private AI Cost Engineering References</h2>
+    <ul>
+      <li><a href="https://privateaipricing.com/private-cloud-vm-vs-on-prem-gpu-cost/">Private Cloud VM vs On-Premises GPU Server Cost (36-Month CapEx Payback Math)</a></li>
+      <li><a href="https://privateaipricing.com/hidden-devops-mlops-costs-private-ai/">Hidden DevOps &amp; MLOps Costs in DIY Private AI Deployments</a></li>
+      <li><a href="https://privateaipricing.com/private-llm-api-vs-dedicated-server-breakeven/">Private LLM API vs Dedicated Server Token Break-Even Analysis</a></li>
+      <li><a href="https://privateaipricing.com/private-ai-compliance-costs-soc2-hipaa-gdpr/">SOC 2 Type II, HIPAA BAA &amp; GDPR Private AI Compliance Cost Drivers</a></li>
+      <li><a href="https://privateaipricing.com/private-ai-gpu-hardware-sizing-cost/">Private AI GPU Hardware Sizing &amp; KV-Cache Concurrency Guide</a></li>
+      <li><a href="https://privateaipricing.com/private-ai-build-vs-buy-tco/">Private AI Build vs Buy vs Managed VM 3-Year TCO Audit</a></li>
+    </ul>
+
+    <h2>Downloadable Dataset</h2>
+    <p>Raw benchmark CSV is distributed under CC-BY-4.0 in <code>data/gpu-vm-benchmarks-2026.csv</code> and bundled inside the <code>private-ai-tco-calc</code> npm package.</p>
+  </main>
+</body>
+</html>

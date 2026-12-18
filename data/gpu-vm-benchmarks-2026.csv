@@ -1,0 +1,7 @@
+tier,gpu_configuration,total_vram_gb,sweet_spot_models,reserved_cloud_usd_mo_low,reserved_cloud_usd_mo_high,on_prem_server_capex_usd,colo_power_usd_mo,typical_team_seats
+TIER_S_L4,1x NVIDIA L4,24,8B-14B FP8/INT4,650,900,14500,380,10-35
+TIER_S_L40S,1x NVIDIA L40S,48,14B-32B FP8 RAG,1100,1650,22500,520,15-60
+TIER_M_2L40S,2x NVIDIA L40S,96,70B FP8 Reasoning,2250,3100,48000,880,50-150
+TIER_M_H100,1x NVIDIA H100 80GB,80,70B FP8 High-Throughput,2450,3400,58000,980,75-180
+TIER_L_2H100,2x NVIDIA H100 80GB NVLink,160,70B-120B MoE HA Pair,4900,6900,148000,1850,150-400
+TIER_XL_4H100,4x-8x NVIDIA H100/H200,320,Frontier MoE Cluster,9800,21000,315000,3400,400-1500
