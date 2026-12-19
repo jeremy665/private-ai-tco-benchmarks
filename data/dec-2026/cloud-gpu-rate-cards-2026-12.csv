@@ -1,0 +1,36 @@
+provider,sku,gpu_model,gpu_count,vram_per_gpu_gb,vram_total_gb,region_tier,node_usd_hr,source_ref,snapshot_sha16,usd_per_gpu_hr,monthly_24x7_usd,monthly_biz260h_usd,annual_24x7_usd,verified_date
+AWS EC2,g6.xlarge,NVIDIA L4,1,24,24,us-east-1 On-Demand,0.8048,aws.amazon.com/ec2/pricing/on-demand/,0419baf0c30b0876,0.8048,588,209,7050,2026-12-19
+AWS EC2,g6.12xlarge,NVIDIA L4,4,24,96,us-east-1 On-Demand,4.6016,aws.amazon.com/ec2/pricing/on-demand/,0419baf0c30b0876,1.1504,3359,1196,40310,2026-12-19
+AWS EC2,g6e.xlarge,NVIDIA L40S,1,48,48,us-east-1 On-Demand,1.861,aws.amazon.com/ec2/pricing/on-demand/,0419baf0c30b0876,1.861,1359,484,16302,2026-12-19
+AWS EC2,g6e.12xlarge,NVIDIA L40S,4,48,192,us-east-1 On-Demand,10.4926,aws.amazon.com/ec2/pricing/on-demand/,0419baf0c30b0876,2.6232,7660,2728,91915,2026-12-19
+AWS EC2,g6e.48xlarge,NVIDIA L40S,8,48,384,us-east-1 On-Demand,30.1312,aws.amazon.com/ec2/pricing/on-demand/,0419baf0c30b0876,3.7664,21996,7834,263949,2026-12-19
+AWS EC2,p4d.24xlarge,NVIDIA A100 40GB,8,40,320,us-east-1 On-Demand,21.9576,aws.amazon.com/ec2/pricing/on-demand/,0419baf0c30b0876,2.7447,16029,5709,192349,2026-12-19
+AWS EC2,p5.48xlarge,NVIDIA H100 SXM,8,80,640,us-east-1 On-Demand,55.04,aws.amazon.com/ec2/pricing/on-demand/,0419baf0c30b0876,6.88,40179,14310,482150,2026-12-19
+AWS EC2,p5e.48xlarge,NVIDIA H200 SXM,8,141,1128,us-east-1 On-Demand,63.296,aws.amazon.com/ec2/pricing/on-demand/,0419baf0c30b0876,7.912,46206,16457,554473,2026-12-19
+Google Cloud,g2-standard-4,NVIDIA L4,1,24,24,us-central1 On-Demand,0.7068,cloud.google.com/products/compute/pricing/accelerator-optimized,79dd375ec75c4297,0.7068,516,184,6192,2026-12-19
+Google Cloud,g2-standard-8,NVIDIA L4,1,24,24,us-central1 On-Demand,0.8536,cloud.google.com/products/compute/pricing/accelerator-optimized,79dd375ec75c4297,0.8536,623,222,7478,2026-12-19
+Google Cloud,g2-standard-24,NVIDIA L4,2,24,48,us-central1 On-Demand,2.0008,cloud.google.com/products/compute/pricing/accelerator-optimized,79dd375ec75c4297,1.0004,1461,520,17527,2026-12-19
+Google Cloud,g2-standard-48,NVIDIA L4,4,24,96,us-central1 On-Demand,4.0017,cloud.google.com/products/compute/pricing/accelerator-optimized,79dd375ec75c4297,1.0004,2921,1040,35055,2026-12-19
+Google Cloud,a2-highgpu-1g,NVIDIA A100 40GB,1,40,40,us-central1 On-Demand,3.6734,cloud.google.com/products/compute/pricing/accelerator-optimized,79dd375ec75c4297,3.6734,2682,955,32179,2026-12-19
+Google Cloud,a2-ultragpu-1g,NVIDIA A100 80GB,1,80,80,us-central1 On-Demand,5.0688,cloud.google.com/products/compute/pricing/accelerator-optimized,79dd375ec75c4297,5.0688,3700,1318,44403,2026-12-19
+Google Cloud,a3-highgpu-8g,NVIDIA H100 SXM,8,80,640,us-central1 On-Demand,88.49,cloud.google.com/products/compute/pricing/accelerator-optimized,79dd375ec75c4297,11.0613,64598,23007,775172,2026-12-19
+Google Cloud,a3-ultragpu-8g,NVIDIA H200 SXM,8,141,1128,us-central1 On-Demand,84.8069,cloud.google.com/products/compute/pricing/accelerator-optimized,79dd375ec75c4297,10.6009,61909,22050,742908,2026-12-19
+Lambda,gpu_1x_a100,NVIDIA A100 40GB,1,40,40,US Cloud On-Demand,1.99,lambda.com/pricing,f3fefbf6997f1d0e,1.99,1453,517,17432,2026-12-19
+Lambda,gpu_8x_a100_80gb,NVIDIA A100 80GB,8,80,640,US Cloud On-Demand,25.52,lambda.com/pricing,f3fefbf6997f1d0e,3.19,18630,6635,223555,2026-12-19
+Lambda,gpu_1x_h100_pcie,NVIDIA H100 PCIe,1,80,80,US Cloud On-Demand,3.79,lambda.com/pricing,f3fefbf6997f1d0e,3.79,2767,985,33200,2026-12-19
+Lambda,gpu_1x_h100_sxm,NVIDIA H100 SXM,1,80,80,US Cloud On-Demand,4.89,lambda.com/pricing,f3fefbf6997f1d0e,4.89,3570,1271,42836,2026-12-19
+Lambda,gpu_8x_h100_sxm,NVIDIA H100 SXM,8,80,640,US Cloud On-Demand,36.72,lambda.com/pricing,f3fefbf6997f1d0e,4.59,26806,9547,321667,2026-12-19
+Lambda,gpu_8x_b200_sxm6,NVIDIA B200 SXM6,8,180,1440,US Cloud On-Demand,61.52,lambda.com/pricing,f3fefbf6997f1d0e,7.69,44910,15995,538915,2026-12-19
+CoreWeave,hgx-8x-l40s,NVIDIA L40S,8,48,384,US On-Demand Node,26.4,coreweave.com/pricing,0c70f1148fdbd5ad,3.3,19272,6864,231264,2026-12-19
+CoreWeave,hgx-8x-a100-80gb,NVIDIA A100 80GB,8,80,640,US On-Demand Node,33.92,coreweave.com/pricing,0c70f1148fdbd5ad,4.24,24762,8819,297139,2026-12-19
+CoreWeave,hgx-8x-h100,NVIDIA H100 SXM,8,80,640,US On-Demand Node,64.56,coreweave.com/pricing,0c70f1148fdbd5ad,8.07,47129,16786,565546,2026-12-19
+CoreWeave,hgx-8x-h200,NVIDIA H200 SXM,8,141,1128,US On-Demand Node,65.12,coreweave.com/pricing,0c70f1148fdbd5ad,8.14,47538,16931,570451,2026-12-19
+CoreWeave,hgx-8x-b200,NVIDIA B200 SXM6,8,180,1440,US On-Demand Node,115.04,coreweave.com/pricing,0c70f1148fdbd5ad,14.38,83979,29910,1007750,2026-12-19
+RunPod Secure,secure-1x-l4,NVIDIA L4,1,24,24,Secure Cloud On-Demand,0.69,runpod.io/pricing,e1cc1c09c2ad12b9,0.69,504,179,6044,2026-12-19
+RunPod Secure,secure-1x-l40s,NVIDIA L40S,1,48,48,Secure Cloud On-Demand,1.09,runpod.io/pricing,e1cc1c09c2ad12b9,1.09,796,283,9548,2026-12-19
+RunPod Secure,secure-1x-a100-pcie,NVIDIA A100 80GB,1,80,80,Secure Cloud On-Demand,2.09,runpod.io/pricing,e1cc1c09c2ad12b9,2.09,1526,543,18308,2026-12-19
+RunPod Secure,secure-1x-a100-sxm,NVIDIA A100 80GB,1,80,80,Secure Cloud On-Demand,2.19,runpod.io/pricing,e1cc1c09c2ad12b9,2.19,1599,569,19184,2026-12-19
+RunPod Secure,secure-1x-h100-pcie,NVIDIA H100 PCIe,1,80,80,Secure Cloud On-Demand,2.89,runpod.io/pricing,e1cc1c09c2ad12b9,2.89,2110,751,25316,2026-12-19
+RunPod Secure,secure-1x-h100-sxm,NVIDIA H100 SXM,1,80,80,Secure Cloud On-Demand,4.39,runpod.io/pricing,e1cc1c09c2ad12b9,4.39,3205,1141,38456,2026-12-19
+RunPod Secure,secure-1x-h200-sxm,NVIDIA H200 SXM,1,141,141,Secure Cloud On-Demand,5.29,runpod.io/pricing,e1cc1c09c2ad12b9,5.29,3862,1375,46340,2026-12-19
+RunPod Secure,secure-1x-b200,NVIDIA B200 SXM6,1,180,180,Secure Cloud On-Demand,8.99,runpod.io/pricing,e1cc1c09c2ad12b9,8.99,6563,2337,78752,2026-12-19

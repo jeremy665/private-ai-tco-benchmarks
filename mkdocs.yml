@@ -1,0 +1,9 @@
+site_name: Private AI TCO & Dec 2026 GPU Rate-Card Benchmarks
+site_url: https://private-ai-tco-benchmarks.readthedocs.io/
+site_description: "Verified December 2026 cloud GPU vs on-premises vs ZDR API rate cards, break-even curves, and deterministic 12m/36m Private AI TCO engine."
+repo_url: https://github.com/jeremy665/private-ai-tco-benchmarks
+docs_dir: rtd
+theme:
+  name: readthedocs
+nav:
+  - Overview & Dec 2026 Rate Cards: index.md

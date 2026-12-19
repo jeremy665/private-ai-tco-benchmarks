@@ -1,0 +1,9 @@
+tier,model,input_usd_per_mtok,output_usd_per_mtok,cached_input_usd_per_mtok,blended_3to1_uncached_usd_mtok,blended_3to1_50pct_cache_usd_mtok,source_ref,snapshot_sha16,verified_date
+Fast Extraction,Claude Haiku 5.5,0.1,0.5,0.01,0.2,0.166,platform.claude.com/docs/en/about-claude/pricing,ed5161252721efa8,2026-12-19
+Fast Extraction,GPT-6 Luna (Standard),0.1,0.5,0.01,0.2,0.166,OpenAI API Pricing Docs (Standard Short Context),0895cb98e2586fa7,2026-12-19
+Mid-Tier Workhorse,GPT-6.1 Terra (Standard),1,5,0.05,2,1.644,OpenAI API Pricing Docs (Standard Short Context),0895cb98e2586fa7,2026-12-19
+Balanced Production,Claude Sonnet 5.5,2,10,0.1,4,3.288,platform.claude.com/docs/en/about-claude/pricing,ed5161252721efa8,2026-12-19
+Balanced Production,GPT-6.2 Sol (Standard),2,10,0.1,4,3.288,OpenAI API Pricing Docs (Standard Short Context),0895cb98e2586fa7,2026-12-19
+Agentic Coding & Reasoning,Claude Opus 5.5,4,20,0.2,8,6.575,platform.claude.com/docs/en/about-claude/pricing,ed5161252721efa8,2026-12-19
+Frontier Long-Horizon,Claude Fable 5.2,8,40,0.2,16,13.075,platform.claude.com/docs/en/about-claude/pricing,ed5161252721efa8,2026-12-19
+Frontier Long-Horizon,GPT-6.3 Astra (Standard),8,40,0.4,16,13.15,OpenAI API Pricing Docs (Standard Short Context),0895cb98e2586fa7,2026-12-19
